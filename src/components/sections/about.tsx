@@ -7,17 +7,16 @@ export function About() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           <Reveal direction="right" duration={0.8} className="relative">
-            <div className="relative w-full max-w-md mx-auto aspect-square rounded-3xl overflow-hidden glass-card p-3">
-              <div className="w-full h-full rounded-2xl bg-gradient-to-br from-indigo-500/30 via-blue-500/20 to-teal-500/30 flex items-center justify-center">
-                <div className="text-center">
-                  <span className="text-8xl font-black gradient-text">
-                    {profile.initial}
-                  </span>
-                  <p className="text-sm text-gray-500 dark:text-gray-400 mt-2 font-mono">
-                    Full Stack Engineer
-                  </p>
-                </div>
+            <div className="relative w-full max-w-md mx-auto aspect-square rounded-3xl glass-card p-3">              <div className="w-full h-full rounded-2xl bg-gradient-to-br from-indigo-500/30 via-blue-500/20 to-teal-500/30 flex items-center justify-center">
+              <div className="text-center">
+                <span className="text-8xl font-black gradient-text">
+                  {profile.initial}
+                </span>
+                <p className="text-sm text-gray-500 dark:text-gray-400 mt-2 font-mono">
+                  Full Stack Engineer
+                </p>
               </div>
+            </div>
               <div className="absolute -bottom-4 -right-4 sm:-bottom-6 sm:-right-6 px-4 py-3 glass-card rounded-2xl shadow-xl">
                 <div className="flex items-center gap-3">
                   <span className="relative flex h-3 w-3">
@@ -43,9 +42,8 @@ export function About() {
             {about.paragraphs.map((p, i) => (
               <p
                 key={i}
-                className={`text-gray-600 dark:text-gray-400 leading-relaxed ${
-                  i === about.paragraphs.length - 1 ? "mb-8" : "mb-5"
-                }`}
+                className={`text-gray-600 dark:text-gray-400 leading-relaxed ${i === about.paragraphs.length - 1 ? "mb-8" : "mb-5"
+                  }`}
               >
                 {p.strong ? (
                   <>

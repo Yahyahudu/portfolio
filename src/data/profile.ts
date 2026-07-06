@@ -37,7 +37,7 @@ export const navLinks = [
 ];
 
 export const about = {
-  yearsExperience: "3+ Years Exp.",
+  yearsExperience: "10+ Years Exp.",
   paragraphs: [
     {
       text: "I'm a dedicated Full Stack Software Engineer based in Abuja, Nigeria, with deep expertise in Flutter, Laravel, ASP.NET Core, and Next.js. I specialize in crafting scalable, secure, and high-performance digital solutions that address real-world business challenges.",
